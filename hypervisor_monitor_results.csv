@@ -1,0 +1,10 @@
+﻿VM_ID,Syscall,User,IP,Hour,Risk,Decision
+vm-payment-01,read,payment_system,10.10.10.50,14,10,ALLOW
+vm-payment-01,write,payment_system,10.10.10.50,14,10,ALLOW
+vm-db-01,read,db_user,10.10.10.60,11,10,ALLOW
+vm-attacker,ptrace,unknown,172.16.9.13,3,65,BLOCK
+vm-attacker,execve,unknown,172.16.9.13,3,95,BLOCK
+vm-payment-01,mmap,payment_system,10.10.10.50,2,50,LIMIT
+vm-db-01,kexec_load,db_user,10.10.10.60,4,75,BLOCK
+vm-new-02,ptrace,attacker2,10.20.30.40,1,85,BLOCK
+vm-payment-01,mprotect,payment_system,10.10.10.50,3,90,BLOCK
